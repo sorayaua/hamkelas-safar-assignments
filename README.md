@@ -24,7 +24,7 @@ style="background-color:#242424; border:2px solid #FFD600; border-radius:12px;">
 
 <tr>
 <td colspan="2" align="center" bgcolor="#FFD600">
-<h2 style="color:#242424;">SORAYA BALUCHI</h2>
+<h2 style="color:#242424;">Soraya Balochi</h2>
 </td>
 </tr>
 
@@ -49,10 +49,10 @@ style="background-color:#242424; border:2px solid #FFD600; border-radius:12px;">
 
 <tr>
 <td align="center">
-<b style="color:#FFD600;">🎓 Student ID 404636251 </b>
+<b style="color:#FFD600;">🎓 Student ID  </b>
 </td>
 <td align="center">
-<code>YOUR_STUDENT_ID</code>
+<code>404636251</code>
 </td>
 </tr>
 
