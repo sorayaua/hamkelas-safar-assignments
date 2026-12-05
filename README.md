@@ -16,3 +16,49 @@
 **نسخه‌ی کارکرده‌ی محصول (MVP):** https://sorayaua.github.io/hamkelas-safar/
 
 **کد محصول:** https://github.com/sorayaua/hamkelas-safar
+
+<div align="center">
+
+<table width="100%" border="0" cellpadding="15"
+style="background-color:#242424; border:2px solid #FFD600; border-radius:12px;">
+
+<tr>
+<td colspan="2" align="center" bgcolor="#FFD600">
+<h2 style="color:#242424;">SORAYA BALUCHI</h2>
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<b style="color:#FFD600;">📞 Contact</b>
+</td>
+<td align="center">
+<code>09022093032</code><br>
+<code>09393372013</code>
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<b style="color:#FFD600;">✈️ Telegram</b>
+</td>
+<td align="center">
+<code>@sorayaua</code>
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<b style="color:#FFD600;">🎓 Student ID 404636251 </b>
+</td>
+<td align="center">
+<code>YOUR_STUDENT_ID</code>
+</td>
+</tr>
+
+</table>
+
+</div>
+
+
+
