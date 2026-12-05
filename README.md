@@ -3,13 +3,10 @@
 # هم‌کلاس‌سفر · Hamkelas Safar
 
 > «تنها نرو؛ هم‌مسیر شو!»
->
->
->
 > ثریا بلوچی (۴۰۴۶۳۶۲۵۱)
 شماره تماس: ۰۹۰۲۲۰۹۳۰۳۲_۰۹۳۹۳۳۷۲۰۱۳
 > ایدی تلگرام: sorayaua
-| 
+ 
 تمرین | موضوع | فایل | نسخه‌ی طراحی‌شده |
 |---|---|---|---|
 | T1 | ایده‌ی استارتاپی | [T1_Startup_Idea.md](T1_Startup_Idea.md) | [مشاهده](https://sorayaua.github.io/hamkelas-safar-assignments/T1_Startup_Idea.html) |
